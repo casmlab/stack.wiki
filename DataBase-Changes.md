@@ -1,0 +1,24 @@
+The database is in mongoDb and consist of the collector names as the db name.
+There are 2 DBs 1)Config DB 2)Tweets DB
+
+## **Config DB**
+The Config db consist of 2 collection names 1)config 2)extra_parametersvalue
+
+The config collection  stores the name of all the collector terms(twitter names of the people whom we follow) of the website with the Tweets DB name and the name of the consumer key,error code Datetime stamp etc.The Config DB is created using the function  def set_collector_detail in models.py.
+
+The extra_parametersvalue stores the details of all the collector term properties which includes computed values like total_urls,total_tweets and other parameters. The extra_parametersvalue collector is created using the function      def Get_Set_OtherParameters in models.py.
+
+Working Steps
+1)User click on a term on the website
+2)Ajax call is made to the views.py 
+3)From views.py the call is made to get_term_details in models.py
+4)From get_term_details the user information is obtained from the project DB
+5)To get the information about tweets we call the function Get_Set_OtherParameters
+6)First a check is made to see that for that particular term does an collector called extra_parameter value exsist,if not it is created.
+7)If the extra_parameter exist
+    7.1)Check to see the total values count in extra_parameter is same as the count value in DB
+    7.2)If values are same fetch values from extra_parameter and display on screen
+    7.3)If values not same re-compute the values and re-store in DB
+8)If the extra_parametervalue DOES NOT exist
+    8.1)Create the collection and compute the values and store in DB
+
