@@ -2,7 +2,7 @@
 
 scp username@beckett.casmlab.org:source localdir path
 
-Group by and aggregration commands,get values with same id_str
+**Group by and aggregration commands,get values with same id_str**
 db.tweets.aggregate({$group:{_id:{id_str:"$id_str"},count:{$sum:1},docs:{$push:"$_id"}}},{$match:{count:{$gt:1}}})
 
 
