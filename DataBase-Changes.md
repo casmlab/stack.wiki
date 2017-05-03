@@ -22,3 +22,13 @@ Working Steps
 8. If the extra_parametervalue DOES NOT exist
     8.1)Create the collection and compute the values and store in DB
 
+**Tweets DB**
+There are 2 kinds of tweets and we display the most recent 200 tweets based on the most recent dates.
+
+1)Tweets tweeted by the person himself eg:Person A tweets "Hello world " on his twitter account
+
+2)Tweets tweeted to a person from other eg: Person B tweets "@A bad day" 
+
+3)All the tweets have an id associated "https://twitter.com/RogueNASA/status/**824693805110722560**"  this id has to be unique and tweets must unqiue id must only be stored in the mongo DB
+
+4)To only add unique id tweets an index with property set for true ids has been created and added in the code whenever a new collector is created ,the code is present in models.py   def set_collector_detail,     dbnamevalue.tweets.create_index('id_str',unique=True)	
