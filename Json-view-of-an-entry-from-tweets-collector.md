@@ -1,6 +1,8 @@
 {
 	"_id" : ObjectId("588d33fa21e3853e45254a07"),
+
 	"contributors" : null,
+
 	"truncated" : true,
 
 	"text" : "This week's profile photo design comes to us via @Signalnoise! You can find out more about him and his work here:… https://t.co/ZjPI0esavB",
