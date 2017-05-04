@@ -21,6 +21,7 @@ Working Steps
     3. If values not same re-compute the values and re-store in DB
 8. If the extra_parametervalue DOES NOT exist
     8.1)Create the collection and compute the values and store in DB
+
 If you add a new value to display or change the logic for counting the entries,you need not go to each and every term and drop the extra_parameter value,simply run this command in mongo  **db.timestamp.update({status:1},{timestamp:new Date(),status:1})**,because this command will update the timestamp value in the create_timestamp db and now when you click to display stats the date of the timestamp is compared to the date stored in the db if not same values are updated and the recent timestamp is stored.
 
 
