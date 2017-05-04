@@ -4,7 +4,8 @@ There are 2 DBs 1)Config DB 2)Tweets DB
 ## **Config DB**
 The Config db consist of 2 collection names 1)config 2)extra_parametersvalue
 
-The config collection  stores the name of all the collector terms(twitter names of the people whom we follow) of the website with the Tweets DB name and the name of the consumer key,error code Datetime stamp etc.The Config DB is created using the function  def set_collector_detail in models.py.
+The config collection  stores the name of all the collector terms(twitter names of the people whom we follow) of the website with the Tweets DB name and the name of the consumer key,error code Datetime stamp etc.The Config DB is created using the function  def set_collector_detail in models.py.The unique term id of each and every term is stored
+in the config db,config collector
 
 The extra_parametersvalue stores the details of all the collector term properties which includes computed values like total_urls,total_tweets and other parameters. The extra_parametersvalue collector is created using the function      def Get_Set_OtherParameters in models.py.
 
