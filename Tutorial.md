@@ -2,7 +2,7 @@
 
 2)Mongo Tutorial =  https://docs.mongodb.com/manual/tutorial/
 
-3) Git tutorial = http://rogerdudler.github.io/git-guide/
+3)  Git tutorial = http://rogerdudler.github.io/git-guide/
 
 If there is an syntax error the apache server will start but the error will **not be present in error.log**.For logical errors you can refer error.log on your local system and the server.
 
